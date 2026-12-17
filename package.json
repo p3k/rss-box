@@ -58,7 +58,7 @@
     "@rollup/plugin-terser": "1.1.0",
     "concurrently": "10.1.0",
     "core-js": "3.51.0",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-svelte": "3.24.1",
     "globals": "17.15.0",
