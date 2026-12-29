@@ -4,6 +4,22 @@
   </summary>
 
   <p>
+    <small>2026-12-29</small>
+    Tightened the screws on the feed proxy and the referrers list.
+  </p>
+  <ul>
+    <li>
+      The feed proxy no longer reaches into its own server, apart from the feeds
+      hosted there
+    </li>
+    <li>Loading a feed gives up after 30 seconds</li>
+    <li>Error messages no longer reveal technical details</li>
+    <li>Asking the proxy too often temporarily blocks your address</li>
+    <li>Referrer data is now limited in size</li>
+    <li>Feeds compressed with deflate are now readable</li>
+  </ul>
+
+  <p>
     <small>2026-10-03</small>
     A better way to pick between a referrer’s multiple feeds, and a couple more IE11
     fixes.
